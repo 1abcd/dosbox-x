@@ -4503,7 +4503,7 @@ Raw OPL 的輸出已存檔:
 DOSBox-X 版本 %s (%s %s %s位元)%s
 .
 :HELP_ABOUT_UPDATED
-組建日期和時間: %s
+建置日期和時間: %s
 .
 :HELP_ABOUT_COPYRIGHT
 著作權 %s-%s %s
