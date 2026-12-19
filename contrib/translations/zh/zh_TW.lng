@@ -626,21 +626,21 @@ MOUSE [/?] [/U] [/V]
 LOADFIX [-xms] [-ems] [-{記憶體用量}] [{程式}] [{選項}]
 LOADFIX -f [-xms] [-ems]
 
-  -xms              於延伸記憶體 (XMS) 配置用量而不是主記憶體
-  -ems              於擴充記憶體 (EMS) 配置用量而不是主記憶體
+  -xms              於延伸記憶體 (XMS) 配置用量而不是傳統記憶體
+  -ems              於擴充記憶體 (EMS) 配置用量而不是傳統記憶體
   -{記憶體用量}     指定要配置的記憶體用量 KB 數
-                    主記憶體預設為 64KB; XMS/EMS 記憶體預設為 1MB
-  -a                自動配置足夠的用量佔滿主記憶體最低層 64KB 位址
+                    傳統記憶體預設為 64KB; XMS/EMS 記憶體預設為 1MB
+  -a                自動配置足夠的用量佔滿傳統記憶體最低層 64KB 位址
   -f (或 -d)        釋放先前配置的記憶體用量
   {程式}            執行指定的程式
   {選項}            程式選項 (如果有)
 
 舉例:
-  [32;1mLOADFIX game.exe[0m     配置 64KB 用量於主記憶體並執行 game.exe
-  [32;1mLOADFIX -a[0m           自動配置開頭 64KB 用量於主記憶體
-  [32;1mLOADFIX -128[0m         配置 128KB 用量於主記憶體
+  [32;1mLOADFIX game.exe[0m     配置 64KB 用量於傳統記憶體並執行 game.exe
+  [32;1mLOADFIX -a[0m           自動配置開頭 64KB 用量於傳統記憶體
+  [32;1mLOADFIX -128[0m         配置 128KB 用量於傳統記憶體
   [32;1mLOADFIX -xms[0m         配置 1MB 用量於 XMS 記憶體
-  [32;1mLOADFIX -f[0m           釋放主記憶體的已配置用量
+  [32;1mLOADFIX -f[0m           釋放傳統記憶體的已配置用量
 
 .
 :MSCDEX_SUCCESS
