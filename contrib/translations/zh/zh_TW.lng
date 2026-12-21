@@ -2629,23 +2629,6 @@ DOS/V V-text 目前狀態為關.
 :SHELL_ALLFILES_CHAR
 a
 .
-:SHELL_CMD_CHOICE_TIMEOUT_ERROR
-CHOICE: 不正確的 timeout 語法. 預期的形式: Tc,nn 或 T:c,nn
-
-.
-:SHELL_CMD_CHOICE_SWITCH_ERROR
-CHOICE: 無效的參數語法. 預期的形式: /C[:]選擇
-
-.
-:SHELL_CMD_CHOICE_DEFAULT_ERROR
-CHOICE: 你的預設選擇不是有效選擇的其中之一.
-
-.
-:SHELL_CMD_CHOICE_SYNTAX_ERROR
-命令列的參數無效. 預期的形式:
-    CHOICE [/C[:]選擇] [/N] [/S] [/T[:]c,nn] [文字]
-
-.
 :SHELL_STARTUP_TITLE
 歡迎使用 DOSBox-X！
 .
@@ -5373,4 +5356,21 @@ CPU: 簡單核心
 .
 :MAPPER:togmenu
 切換選單列顯示
+.
+:SHELL_CMD_CHOICE_TIMEOUT_ERROR
+CHOICE: 不正確的 timeout 語法. 預期的形式: Tc,nn 或 T:c,nn
+
+.
+:SHELL_CMD_CHOICE_SWITCH_ERROR
+CHOICE: 無效的參數語法. 預期的形式: /C[:]選擇
+
+.
+:SHELL_CMD_CHOICE_DEFAULT_ERROR
+CHOICE: 你的預設選擇不是有效選擇的其中之一.
+
+.
+:SHELL_CMD_CHOICE_SYNTAX_ERROR
+命令列的參數無效. 預期的形式:
+    CHOICE [/C[:]選擇] [/N] [/S] [/T[:]c,nn] [文字]
+
 .
