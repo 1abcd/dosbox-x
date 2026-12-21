@@ -1,4 +1,4 @@
-:DOSBOX-X:LANGUAGE:Traditional Chinese (Taiwan)
+:DOSBOX-X:LANGUAGE:Traditional Chinese
 :DOSBOX-X:CODEPAGE:950
 :DOSBOX-X:VERSION:2026.12.01
 :DOSBOX-X:REMARK:設定好中文語言與字型後，就可以直接支援中文顯示和列印。國家和字碼頁選項可以留空，或設為「886,950」、「886,951」。
@@ -761,7 +761,7 @@ MSCDEX 錯誤: 未知錯誤.
 
 .
 :PROGRAM_RESCAN_HELP
-藉由清除快取的方式來重新整理, 取得已掛載磁碟機在主機系統上受到的變更.
+藉由清除快取的方式來重新整理, 以取得已掛載磁碟機在主機系統上受到的變更.
 
 RESCAN [/A] [/Q]
 RESCAN [磁碟機:] [/Q]
@@ -1328,7 +1328,7 @@ qcow2 映像 '%s' 不支援
 :PROGRAM_IMGMAKE_SYNTAX
 建立軟碟或硬碟映像檔.
 用法: [34;1mIMGMAKE [檔案] [-t 類型] [[-size 容量大小] | [-chs 版面]] [-spc] [-nofs][0m
-  [34;1m[-bat] [-fat] [-fatcopies] [-rootdir] [-force][0m
+  [34;1m[-bat] [-fat] [-fatcopies] [-rootdir] [-force] [-source 來源] [-retries 數字][0m
   檔案: 要建立的映像檔 (如未指定將使用 [33;1mIMGMAKE.IMG[0m) - [31;1m路徑為主機系統路徑[0m
   -t: 映像檔類型.
     [33;1m軟碟範本[0m (列出名稱之數字為磁片的大小 KB 數, 或者 fd=fd_1440):
@@ -1346,6 +1346,8 @@ qcow2 映像 '%s' 不支援
   -spc: 指定每個叢集所包含的磁區數 (必須為 2 的冪次方). -label 磁碟機標籤.
   -rootdir: 根目錄下的項目數. -partofs: 硬碟分割區開始位置.
   -align: 對齊檔案系統結構. 指定磁區數, 或加上 'K' 尾碼表示 KB.
+  -source: 軟碟機代號 - 如果指定了此參數, 映像檔將從軟碟機中的磁片讀取.
+  -retries: 當試圖從已損壞磁片中讀取時所需的重試次數 (1-99).
   [32;1m-examples: 顯示用法舉例.[0m
 .
 :IMAGEMOUNT_CHANGE_DOSVER
@@ -1363,6 +1365,17 @@ qcow2 映像 '%s' 不支援
   [32;1mIMGMAKE c:\disk.img -t hd_520 -nofs[0m     - 建立 520MB 空白硬碟映像檔
   [32;1mIMGMAKE c:\disk.img -t hd_2gig -fat 32[0m  - 建立 2GB FAT32 硬碟映像檔
   [32;1mIMGMAKE c:\disk.img -t hd -chs 130,2,17[0m - 以指定的 CHS 版面建立硬碟映像檔
+  [32;1mIMGMAKE c:\disk.img -source a[0m           - 從實體軟碟機 A: 中讀取映像
+
+.
+:PROGRAM_IMGMAKE_FLREAD
+磁碟版面: %d 個磁柱, %d 個磁頭, %d 個磁區, %d 千位元組
+
+
+.
+:PROGRAM_IMGMAKE_FLREAD2
+%s =良好, %s =重試後良好, ! =CRC 錯誤, x =磁區找不到, ? =未知
+
 
 .
 :PROGRAM_IMGMAKE_FILE_EXISTS
