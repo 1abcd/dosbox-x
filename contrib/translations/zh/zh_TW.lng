@@ -3645,7 +3645,7 @@ xBRZ Bilinear
 輸出
 .
 :MENU:output_surface
-軟體繪製 (Surface)
+軟體算繪 (Surface)
 .
 :MENU:output_direct3d
 Direct3D
