@@ -2991,7 +2991,7 @@ LOADHIGH        [磁碟機:][路徑]檔名 [參數]
 
 .
 :SHELL_CMD_CHOICE_HELP
-等待使用者一個按鍵輸入, 以在一組選擇中選出其中一個.
+等待使用者輸入一個按鍵, 以在一組選擇中選出其中一個.
 
 .
 :SHELL_CMD_CHOICE_HELP_LONG
